@@ -11,7 +11,7 @@
 function charCount(str) {
   // make object to return at end;
   // loop over string, for each character...
-  //if the char is a number/string AND is a ley in object, add one to count
+  //if the char is a number/string AND is in a object, add one to count
   //if the char is a number/letter and not in object, add it to object and set value to 1
   //if character is something else (space, special characters etc...) ignore it
   // return object at end
