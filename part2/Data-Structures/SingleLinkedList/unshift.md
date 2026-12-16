@@ -1,0 +1,13 @@
+# Unshifting:
+
+- Adding a new node to the beginning of the Linked List!
+
+# Pseudocode:
+
+- This function should accept a value.
+- Create a new node using the value passed to the function
+- If there is no head property on the list, set the head and tail to be newly created node
+- Otherwise set the newly created node's next property to be the current head property on the list
+- Set the head proprty on the list to be that newly created node
+- increment the length of the list by 1
+- Return the linked list
