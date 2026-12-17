@@ -1,0 +1,15 @@
+# REVERSE:
+
+- Reversing the Linked List in place!
+
+# PSEUDOCODE:
+
+- Swap the head and tail
+- Create a variable called next
+- Create a variable called prev
+- Create a variable called node and initialize it to the head property
+- Loop throgth the list
+- Set next to be the next property on whatever node is
+- Set the next property on the node to be whatever prev is
+- Set prev to be the value of the node variable
+- Set the node variable to be value ot the next variable

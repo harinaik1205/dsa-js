@@ -73,11 +73,43 @@ class SinglyLinkedList {
     }
     return current;
   }
+  set(value, index) {
+    const foundNode = this.get(index);
+    if (!foundNode) return false;
+    foundNode.value = value;
+    return true;
+  }
+  insert(value, index) {
+    if (index < 0 || index > this.length) return false;
+    if (index === this.length) return !!this.push(value);
+    if (index === 0) return !!this.unshift(value);
+    const newNode = new Node(value);
+    const prevNode = this.get(index - 1);
+    newNode.next = prevNode.next;
+    prevNode.next = newNode;
+    this.length++;
+    return true;
+  }
+  remove(index) {
+    if (index < 0 || index > this.length) return;
+    if (index === 0) return this.shift();
+    if (index === this.length - 1) return this.pop();
+    const prevNode = this.get(index - 1);
+    const removedNode = prevNode.next;
+    prevNode.next = removedNode.next;
+    this.length--;
+    return removedNode;
+  }
 }
 
 const list = new SinglyLinkedList();
-list.push("Hi");
-list.push("Shravy's");
-
-console.log(list.unshift("hello"));
-console.log(list.get(2));
+list.push("Got the");
+list.push("with ctc of 6lpa");
+list.insert("job", 1);
+list.insert("hiigbf", 2);
+list.insert("Joining in Jan, 2027", 3);
+list.unshift("Finally");
+list.push("Location Hyderabad");
+console.log(list);
+console.log(list.remove(2));
+console.log(list);
