@@ -16,3 +16,10 @@
 - Indexed in order!
 - Insertion and deletion can be expensive
 - Can quickly be accessed at a specific index
+
+# Big O:
+
+- Insertion - O(1)
+- Removal - It depends - O(1) or O(n)
+- Searching - O(n)
+- Access - O(n)

@@ -100,16 +100,38 @@ class SinglyLinkedList {
     this.length--;
     return removedNode;
   }
+
+  reverse() {
+    let node = this.head;
+    this.head = this.tail;
+    this.tail = node;
+    let next;
+    let prev = null;
+    for (let i = 0; i < this.length; i++) {
+      next = node.next;
+      node.next = prev;
+      prev = node;
+      node = next;
+    }
+    return this;
+  }
+
+  print() {
+    let arr = [];
+    let current = this.head;
+    while (current) {
+      arr.push(current.value);
+      current = current.next;
+    }
+    console.log(arr);
+  }
 }
 
 const list = new SinglyLinkedList();
-list.push("Got the");
-list.push("with ctc of 6lpa");
-list.insert("job", 1);
-list.insert("hiigbf", 2);
-list.insert("Joining in Jan, 2027", 3);
-list.unshift("Finally");
-list.push("Location Hyderabad");
-console.log(list);
-console.log(list.remove(2));
-console.log(list);
+list.push(1);
+list.push(2);
+list.push(3);
+list.push(4);
+list.print();
+list.reverse();
+list.print();
